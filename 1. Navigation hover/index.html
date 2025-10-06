@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		 <title>Navigation Hover</title>
+  	<meta name="description" content="Navegación centrada con subrayado animado en hover/active, accesible y responsiva. 100% CSS." />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="stylesheet" href="./styles.css" />
+	</head>
+	<body>
+    <nav class="tab-container" role="tablist" aria-label="Portfolio sections">
+        <button class="tab" role="tab" aria-selected="false" aria-controls="animation-panel" id="animation-tab" tabindex="-1" data-tab="animation">
+            <a href="#animation">Animation</a>
+        </button>
+        <button class="tab active" role="tab" aria-selected="true" aria-controls="branding-panel" id="branding-tab" tabindex="0" data-tab="branding">
+            <a href="#branding">Branding</a>
+        </button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="illustration-panel" id="illustration-tab" tabindex="-1" data-tab="illustration">
+            <a href="#illustration">Illustration</a>
+        </button>
+    </nav>
+
+		<script src="./script.js" defer></script>
+	</body>
+</html>

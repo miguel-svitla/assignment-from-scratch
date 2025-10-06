@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Summer Collection 2020</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cardo&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Left Section - Hero -->
+    <div class="hero-section">
+      <!-- Image carousel -->
+      <div class="carousel" id="carousel">
+        <img src="https://images.pexels.com/photos/458766/pexels-photo-458766.jpeg" alt="Fashion collection 1" class="active">
+        <img src="https://images.pexels.com/photos/1926769/pexels-photo-1926769.jpeg" alt="Fashion collection 2">
+        <img src="https://images.pexels.com/photos/1055691/pexels-photo-1055691.jpeg" alt="Fashion collection 3">
+      </div>
+      
+      <!-- Dark overlay -->
+      <div class="overlay"></div>
+      
+      <!-- Content over image -->
+      <div class="hero-content">
+        <!-- Header -->
+        <div class="header">
+          <div class="menu-button">
+            <div class="menu-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 6H20M4 12H20M4 18H20" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <p class="menu-text" id="menuText">Menu</p>
+          </div>
+          <div class="language-selector" id="langSelectorMobile">
+            <button class="language-button active" data-lang="en">EN</button>
+            <button class="language-button" data-lang="fr">FR</button>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="navigation">
+          <div class="collection-text" id="collectionText">Summer Collection 2020</div>
+          <div class="nav-controls">
+            <button class="nav-button" id="prevBtn">Previous</button>
+            <div class="progress-bar">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <button class="nav-button" id="nextBtn">Next</button>
+          </div>
+        </div>
+
+        <!-- Title -->
+        <div class="title-section">
+          <h1 class="main-title" id="mainTitle">Summer 2020</h1>
+          <button class="mobile-button" id="mobileBtn">Shop now</button>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook">FB</a>
+            <a href="https://pinterest.com" target="_blank" aria-label="Pinterest">PIN</a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram">IG</a>
+          </div>
+          <div class="slide-indicators" id="indicators"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Section - Gallery -->
+    <div class="gallery-section">
+      <div class="language-selector-desktop">
+        <div class="language-selector" id="langSelectorDesktop">
+          <button class="language-button active" data-lang="en">EN</button>
+          <button class="language-button" data-lang="fr">FR</button>
+        </div>
+      </div>
+
+      <!-- Large image -->
+      <div class="large-image-container">
+        <div class="large-image-wrapper">
+          <img src="https://images.pexels.com/photos/32832335/pexels-photo-32832335.jpeg" alt="Fashion model">
+        </div>
+      </div>
+
+      <!-- Small image and button -->
+      <div class="bottom-section">
+        <div class="small-image-wrapper">
+          <img src="https://images.pexels.com/photos/32206234/pexels-photo-32206234.jpeg" alt="Fashion accessories">
+        </div>
+        <div class="button-container">
+          <button class="cta-button" id="ctaBtn">Shop now</button>
+        </div>
+      </div>
+
+      <!-- Rotated text -->
+      <div class="rotated-text">
+        <div class="rotated-text-inner">
+          <p id="refText">Ref. 6687/787</p>
+          <div class="rotated-divider"></div>
+          <p id="ribbonText">White loose dress</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
